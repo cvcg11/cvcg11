@@ -30,8 +30,8 @@ My current interests include **Google Cloud Platform (GCP)**, containerized depl
 ```txt
 Total Time: 1,221 hrs 7 mins
 
-Java                555 hrs 48 mins       ▱▱▱▱▱▱▱▱▱▱▱▰▰▰▰▰▰▰▰▰▰▰▰▰▰   44.46 %
-JavaScript          279 hrs 8 mins        ▱▱▱▱▱▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   22.33 %
+Java                555 hrs 48 mins       ▱▱▱▱▱▱▱▱▱▱▱▰▰▰▰▰▰▰▰▰▰▰▰▰▰   44.45 %
+JavaScript          279 hrs 8 mins        ▱▱▱▱▱▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   22.32 %
 SQL                 50 hrs 25 mins        ▱▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰   04.03 %
 ```
 
