@@ -21,7 +21,7 @@ My current interests include **Google Cloud Platform (GCP)**, containerized depl
 
 **Backend:** Java · Spring Boot · REST APIs · Spring Security · JPA/Hibernate  
 **Cloud & DevOps:** Google Cloud Platform · Cloud Run · Docker · GitHub Actions · CI/CD  
-**Data & integrations:** PostgreSQL · OAuth/OIDC · Cloudinary · Webhooks · MCP
+**Data & integrations:** PostgreSQL · OAuth/OIDC · MCP
 
 ## Development Time
 
